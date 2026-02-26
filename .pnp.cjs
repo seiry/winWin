@@ -4824,7 +4824,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/types", "npm:7.23.6"],\
           ["kleur", "npm:4.1.5"],\
           ["million", "npm:2.6.4"],\
-          ["rollup", "npm:3.29.5"],\
+          ["rollup", "npm:3.30.0"],\
           ["unplugin", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
@@ -5759,11 +5759,11 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["rollup", [\
-      ["npm:3.29.5", {\
-        "packageLocation": "./.next/cache/yarn-cache/rollup-npm-3.29.5-4622371c71-5ce0e5f1d9.zip/node_modules/rollup/",\
+      ["npm:3.30.0", {\
+        "packageLocation": "./.next/cache/yarn-cache/rollup-npm-3.30.0-68d1dbc141-6e29c8844e.zip/node_modules/rollup/",\
         "packageDependencies": [\
           ["fsevents", "patch:fsevents@npm%3A2.3.3#optional!builtin<compat/fsevents>::version=2.3.3&hash=df0bf1"],\
-          ["rollup", "npm:3.29.5"]\
+          ["rollup", "npm:3.30.0"]\
         ],\
         "linkType": "HARD"\
       }]\
