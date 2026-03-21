@@ -36,7 +36,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-config-prettier", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:10.1.8"],\
           ["eslint-plugin-prettier", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:5.5.4"],\
           ["million", "npm:2.6.4"],\
-          ["next", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:15.5.9"],\
+          ["next", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:15.5.14"],\
           ["normalize.css", "npm:8.0.1"],\
           ["prettier", "npm:3.6.2"],\
           ["react", "npm:19.1.0"],\
@@ -935,10 +935,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@next/env", [\
-      ["npm:15.5.9", {\
-        "packageLocation": "./.next/cache/yarn-cache/@next-env-npm-15.5.9-dcfb92230e-9623297013.zip/node_modules/@next/env/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.next/cache/yarn-cache/@next-env-npm-15.5.14-9741b15911-1329983f0d.zip/node_modules/@next/env/",\
         "packageDependencies": [\
-          ["@next/env", "npm:15.5.9"]\
+          ["@next/env", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -954,73 +954,73 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@next/swc-darwin-arm64", [\
-      ["npm:15.5.7", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-darwin-arm64-npm-15.5.7-fcd408d003/node_modules/@next/swc-darwin-arm64/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-darwin-arm64-npm-15.5.14-0ec452adf4/node_modules/@next/swc-darwin-arm64/",\
         "packageDependencies": [\
-          ["@next/swc-darwin-arm64", "npm:15.5.7"]\
+          ["@next/swc-darwin-arm64", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-darwin-x64", [\
-      ["npm:15.5.7", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-darwin-x64-npm-15.5.7-06eece9a9c/node_modules/@next/swc-darwin-x64/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-darwin-x64-npm-15.5.14-08f2d22b2b/node_modules/@next/swc-darwin-x64/",\
         "packageDependencies": [\
-          ["@next/swc-darwin-x64", "npm:15.5.7"]\
+          ["@next/swc-darwin-x64", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-linux-arm64-gnu", [\
-      ["npm:15.5.7", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-linux-arm64-gnu-npm-15.5.7-b1a623929b/node_modules/@next/swc-linux-arm64-gnu/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-linux-arm64-gnu-npm-15.5.14-d10a7b4e8c/node_modules/@next/swc-linux-arm64-gnu/",\
         "packageDependencies": [\
-          ["@next/swc-linux-arm64-gnu", "npm:15.5.7"]\
+          ["@next/swc-linux-arm64-gnu", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-linux-arm64-musl", [\
-      ["npm:15.5.7", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-linux-arm64-musl-npm-15.5.7-27fda8742b/node_modules/@next/swc-linux-arm64-musl/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-linux-arm64-musl-npm-15.5.14-5f7ed0ca17/node_modules/@next/swc-linux-arm64-musl/",\
         "packageDependencies": [\
-          ["@next/swc-linux-arm64-musl", "npm:15.5.7"]\
+          ["@next/swc-linux-arm64-musl", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-linux-x64-gnu", [\
-      ["npm:15.5.7", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-linux-x64-gnu-npm-15.5.7-43740fe0d6/node_modules/@next/swc-linux-x64-gnu/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-linux-x64-gnu-npm-15.5.14-61374aedfc/node_modules/@next/swc-linux-x64-gnu/",\
         "packageDependencies": [\
-          ["@next/swc-linux-x64-gnu", "npm:15.5.7"]\
+          ["@next/swc-linux-x64-gnu", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-linux-x64-musl", [\
-      ["npm:15.5.7", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-linux-x64-musl-npm-15.5.7-84b87ecaf5/node_modules/@next/swc-linux-x64-musl/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-linux-x64-musl-npm-15.5.14-557e366fa7/node_modules/@next/swc-linux-x64-musl/",\
         "packageDependencies": [\
-          ["@next/swc-linux-x64-musl", "npm:15.5.7"]\
+          ["@next/swc-linux-x64-musl", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-win32-arm64-msvc", [\
-      ["npm:15.5.7", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-win32-arm64-msvc-npm-15.5.7-bf2ed87e86/node_modules/@next/swc-win32-arm64-msvc/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-win32-arm64-msvc-npm-15.5.14-7fdc5204f7/node_modules/@next/swc-win32-arm64-msvc/",\
         "packageDependencies": [\
-          ["@next/swc-win32-arm64-msvc", "npm:15.5.7"]\
+          ["@next/swc-win32-arm64-msvc", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-win32-x64-msvc", [\
-      ["npm:15.5.7", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-win32-x64-msvc-npm-15.5.7-ac0b4ccc34/node_modules/@next/swc-win32-x64-msvc/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-win32-x64-msvc-npm-15.5.14-351555c84c/node_modules/@next/swc-win32-x64-msvc/",\
         "packageDependencies": [\
-          ["@next/swc-win32-x64-msvc", "npm:15.5.7"]\
+          ["@next/swc-win32-x64-msvc", "npm:15.5.14"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5021,25 +5021,25 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["next", [\
-      ["npm:15.5.9", {\
-        "packageLocation": "./.next/cache/yarn-cache/next-npm-15.5.9-c16f969d8a-ac27b82de0.zip/node_modules/next/",\
+      ["npm:15.5.14", {\
+        "packageLocation": "./.next/cache/yarn-cache/next-npm-15.5.14-48d40e98bb-2a8515ab08.zip/node_modules/next/",\
         "packageDependencies": [\
-          ["next", "npm:15.5.9"]\
+          ["next", "npm:15.5.14"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:15.5.9", {\
-        "packageLocation": "./.yarn/__virtual__/next-virtual-8d99e92bb4/1/.next/cache/yarn-cache/next-npm-15.5.9-c16f969d8a-ac27b82de0.zip/node_modules/next/",\
+      ["virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:15.5.14", {\
+        "packageLocation": "./.yarn/__virtual__/next-virtual-62b86c7f7e/1/.next/cache/yarn-cache/next-npm-15.5.14-48d40e98bb-2a8515ab08.zip/node_modules/next/",\
         "packageDependencies": [\
-          ["@next/env", "npm:15.5.9"],\
-          ["@next/swc-darwin-arm64", "npm:15.5.7"],\
-          ["@next/swc-darwin-x64", "npm:15.5.7"],\
-          ["@next/swc-linux-arm64-gnu", "npm:15.5.7"],\
-          ["@next/swc-linux-arm64-musl", "npm:15.5.7"],\
-          ["@next/swc-linux-x64-gnu", "npm:15.5.7"],\
-          ["@next/swc-linux-x64-musl", "npm:15.5.7"],\
-          ["@next/swc-win32-arm64-msvc", "npm:15.5.7"],\
-          ["@next/swc-win32-x64-msvc", "npm:15.5.7"],\
+          ["@next/env", "npm:15.5.14"],\
+          ["@next/swc-darwin-arm64", "npm:15.5.14"],\
+          ["@next/swc-darwin-x64", "npm:15.5.14"],\
+          ["@next/swc-linux-arm64-gnu", "npm:15.5.14"],\
+          ["@next/swc-linux-arm64-musl", "npm:15.5.14"],\
+          ["@next/swc-linux-x64-gnu", "npm:15.5.14"],\
+          ["@next/swc-linux-x64-musl", "npm:15.5.14"],\
+          ["@next/swc-win32-arm64-msvc", "npm:15.5.14"],\
+          ["@next/swc-win32-x64-msvc", "npm:15.5.14"],\
           ["@opentelemetry/api", null],\
           ["@playwright/test", null],\
           ["@swc/helpers", "npm:0.5.15"],\
@@ -5051,13 +5051,13 @@ const RAW_RUNTIME_STATE =
           ["@types/sass", null],\
           ["babel-plugin-react-compiler", null],\
           ["caniuse-lite", "npm:1.0.30001579"],\
-          ["next", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:15.5.9"],\
+          ["next", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:15.5.14"],\
           ["postcss", "npm:8.4.31"],\
           ["react", "npm:19.1.0"],\
           ["react-dom", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:19.1.0"],\
           ["sass", null],\
           ["sharp", "npm:0.34.3"],\
-          ["styled-jsx", "virtual:8d99e92bb45e119b30ce765ce6c00f7de243c815670c72dedfe3f73d1e2ded455f342f8511ccaaf1724a51204dc332dd4d34edff0f7724c06abc277d09649b82#npm:5.1.6"]\
+          ["styled-jsx", "virtual:62b86c7f7eeb0eb0890cb0ae29540ed00ab86f351afbb234adca81f17a4ddb8080e0b43e4d6bf63415324e436cecc86e7eea374877a50008b2c00e7d5191f99d#npm:5.1.6"]\
         ],\
         "packagePeers": [\
           "@opentelemetry/api",\
@@ -5800,7 +5800,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-config-prettier", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:10.1.8"],\
           ["eslint-plugin-prettier", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:5.5.4"],\
           ["million", "npm:2.6.4"],\
-          ["next", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:15.5.9"],\
+          ["next", "virtual:e034fe5d8f1a42677026120f9b1be0d62b2cf0a8f10c9fa7a202163182129a0743ee5602ad640331a9adb0de03a74d457a06be70331b985a6637a8ae485bf3b2#npm:15.5.14"],\
           ["normalize.css", "npm:8.0.1"],\
           ["prettier", "npm:3.6.2"],\
           ["react", "npm:19.1.0"],\
@@ -6462,8 +6462,8 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:8d99e92bb45e119b30ce765ce6c00f7de243c815670c72dedfe3f73d1e2ded455f342f8511ccaaf1724a51204dc332dd4d34edff0f7724c06abc277d09649b82#npm:5.1.6", {\
-        "packageLocation": "./.yarn/__virtual__/styled-jsx-virtual-3948fac67f/1/.next/cache/yarn-cache/styled-jsx-npm-5.1.6-623e2e7d45-ba01200e82.zip/node_modules/styled-jsx/",\
+      ["virtual:62b86c7f7eeb0eb0890cb0ae29540ed00ab86f351afbb234adca81f17a4ddb8080e0b43e4d6bf63415324e436cecc86e7eea374877a50008b2c00e7d5191f99d#npm:5.1.6", {\
+        "packageLocation": "./.yarn/__virtual__/styled-jsx-virtual-4ba717d542/1/.next/cache/yarn-cache/styled-jsx-npm-5.1.6-623e2e7d45-ba01200e82.zip/node_modules/styled-jsx/",\
         "packageDependencies": [\
           ["@babel/core", null],\
           ["@types/babel-plugin-macros", null],\
@@ -6472,7 +6472,7 @@ const RAW_RUNTIME_STATE =
           ["babel-plugin-macros", null],\
           ["client-only", "npm:0.0.1"],\
           ["react", "npm:19.1.0"],\
-          ["styled-jsx", "virtual:8d99e92bb45e119b30ce765ce6c00f7de243c815670c72dedfe3f73d1e2ded455f342f8511ccaaf1724a51204dc332dd4d34edff0f7724c06abc277d09649b82#npm:5.1.6"]\
+          ["styled-jsx", "virtual:62b86c7f7eeb0eb0890cb0ae29540ed00ab86f351afbb234adca81f17a4ddb8080e0b43e4d6bf63415324e436cecc86e7eea374877a50008b2c00e7d5191f99d#npm:5.1.6"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
